@@ -6,6 +6,9 @@ import 'screens/kasir_screen.dart';
 import 'screens/orders_screen.dart';
 import 'screens/transactions_screen.dart';
 import 'screens/add_product_screen.dart';
+import 'screens/payment_screen.dart';
+import 'screens/reports_screen.dart';
+import 'screens/report_detail_screen.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -41,6 +44,9 @@ class MyApp extends StatelessWidget {
           '/orders': (context) => const OrdersScreen(),
           '/transactions': (context) => const TransactionsScreen(),
           '/add-product': (context) => const AddProductScreen(),
+          '/payment': (context) => const PaymentScreen(),
+          '/reports': (context) => const ReportsScreen(),
+          '/report-detail': (context) => const ReportDetailScreen(),
         },
       ),
     );

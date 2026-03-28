@@ -140,7 +140,7 @@ class _KasirScreenState extends State<KasirScreen> {
                 children: [
                   _buildDrawerItem(Icons.point_of_sale, 'Kasir', isActive: true),
                   _buildDrawerItem(Icons.receipt_long, 'Riwayat Transaksi', onTap: () => Navigator.pushNamed(context, '/transactions')),
-                  _buildDrawerItem(Icons.assessment, 'Laporan'),
+                  _buildDrawerItem(Icons.assessment, 'Laporan', onTap: () => Navigator.pushNamed(context, '/reports')),
                   _buildDrawerItem(Icons.inventory_2, 'Kelola Produk', onTap: () => Navigator.pushNamed(context, '/add-product')),
                   _buildDrawerItem(Icons.store, 'Kelola Toko'),
                   _buildDrawerItem(Icons.people, 'Pelanggan'),
@@ -264,10 +264,7 @@ class _KasirScreenState extends State<KasirScreen> {
               ),
               child: InkWell(
                 onTap: () {
-                  posProvider.placeOrder();
-                  ScaffoldMessenger.of(context).showSnackBar(
-                    const SnackBar(content: Text('Pesanan berhasil dibuat')),
-                  );
+                  Navigator.pushNamed(context, '/payment');
                 },
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
